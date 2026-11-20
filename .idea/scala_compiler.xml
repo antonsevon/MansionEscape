@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="MansionEscape,MansionEscape.main,MansionEscape.test,mansionescape_1395,mansionescape_1395.main,mansionescape_1395.test" />
+  </component>
+</project>

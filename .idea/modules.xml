@@ -2,6 +2,10 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/MansionEscape/MansionEscape.iml" filepath="$PROJECT_DIR$/.idea/modules/MansionEscape/MansionEscape.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/MansionEscape/MansionEscape.MansionEscape-build.iml" filepath="$PROJECT_DIR$/.idea/modules/MansionEscape/MansionEscape.MansionEscape-build.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/MansionEscape/MansionEscape.main.iml" filepath="$PROJECT_DIR$/.idea/modules/MansionEscape/MansionEscape.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/MansionEscape/MansionEscape.test.iml" filepath="$PROJECT_DIR$/.idea/modules/MansionEscape/MansionEscape.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/MansionEscaspe.iml" filepath="$PROJECT_DIR$/MansionEscaspe.iml" />
     </modules>
   </component>

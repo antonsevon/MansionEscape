@@ -7,11 +7,6 @@ import scala.language.adhocExtensions
 import scala.swing.*
 import scala.swing.event.* // enable extension of Swing classes
 
-////////////////// NOTE TO STUDENTS //////////////////////////
-// For the purposes of our course, it’s not necessary
-// that you understand or even look at the code in this file.
-//////////////////////////////////////////////////////////////
-
 /* The singleton object `AdventureGUI` represents a GUI-based version of the Adventure
    game application. The object serves as a possible entry point for the game app, and can
    be run to start up a user interface that operates in a separate window. The GUI reads

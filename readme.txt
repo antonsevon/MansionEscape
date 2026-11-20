@@ -1,4 +1,8 @@
-Peli tarvitsee toimiakseen Adventure-moduulia.
+A simple text-based adventure game.
 
-Käytimme pelin luomisessa avuksi ChatGPT:tä, joka auttoi kieliopissa, 
-kuvauksien luomisessa sekä kuvien (ASCII-tekstitaiteen) luomisessa.
+Start the game through /src/main/scala/ui/AdventureGUI
+
+See walktr
+
+Notes:
+OpenAI GPT 4 was used with grammar, descriptions and images.
