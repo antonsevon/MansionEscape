@@ -1,0 +1,97 @@
+Mansion Escape walkthrough
+
+Player in the downstairs hall
+- Enter 'kitchen'
+
+Player in the kitchen
+- Get 'recipe' // For statue lock
+- Get 'matches'
+- Enter 'dining room'
+
+Player in the dining room
+- Examine 'cupboard'
+- Get 'ripped page' // For fireplace lock
+- Get 'candle' // For hidden passage
+- Enter 'hall'
+
+Player in the downstairs hall
+- Enter 'conservatory'
+
+Player in the conservatory
+- Get 'decorated window' (you get the glass pane) // For fireplace lock
+- Enter 'hall'
+
+Player in the downstairs hall
+- Enter 'upstairs'
+
+Player in the upstairs hall
+- Enter 'study'
+
+Player in the study
+- Get 'letter' // For statue lock
+- Get 'note' (clue for fireplace lock)
+- Examine 'recipe' // For statue lock
+- Examine 'letter' // For statue lock
+  - Solve the letter riddle using the 'letter', 'recipe' and 'portrait of man'
+    to get the password 'FERA' for the statue lock in the downstairs hall
+- Enter 'hall'
+
+Player in the upstairs hall
+- Enter 'attic'
+
+Player in the attic
+- Get 'lantern' // For hidden passage
+- Enter 'hall'
+
+Player in the upstairs hall
+- Enter 'downstairs'
+
+Player in the downstairs hall
+- Examine 'statue'
+- Open 'statue lock'
+  - Enter the code 'FERA'
+- Enter 'cellar'
+
+Player in the cellar
+- Get 'broken nameplate' // For door lock
+- Enter 'hall'
+
+Player in the upstairs hall
+- Enter 'portrait gallery'
+
+Player in the portrait gallery
+- Examine 'portrait of bride' // For door lock
+- Use 'broken nameplate' with 'fractured nameplate' // For door lock
+    - You get the password 'AEM' for the door lock in the upstairs hall
+- Enter 'hall'
+
+Player in the downstairs hall
+- Enter 'upstairs'
+
+Player in the upstairs hall
+- Examine 'locked door'
+- Open 'door lock'
+  - Enter the code 'AEM'
+- Enter 'oratory'
+
+Player in the oratory
+- Examine 'pulpit'
+- Get 'prayer book' // For fireplace lock
+- Use 'prayer book' with 'ripped page'
+- Use 'complete prayer book' with 'glass pane'
+    - You get the password 'PSWRD' for the fireplace lock in the cellar
+- Enter 'hall'
+
+Player in the downstairs hall
+- Enter 'downstairs'
+
+Player in the downstairs hall
+- Enter 'cellar'
+
+Player in the cellar
+- Examine 'fireplace'
+- Open 'fireplace lock'
+  - Enter the code 'PSWRD'
+- Use 'candle' with 'lantern'
+- Use 'working lantern' with 'matches'
+- Enter 'hidden passage'
