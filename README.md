@@ -4,11 +4,11 @@
 A simple text-based adventure game.
 
 ## Screenshots
-![Starting the game](/Screenshots/Start)
-![Intro](/Screenshots/Intro)
-![List of commands](/Screenshots/Help)
-![Inventory](/Screenshots/Inventory)
-![Opening locks](/Screenshots/Open)
+![Starting the game](/Screenshots/Start.png)
+![Intro](/Screenshots/Intro.png)
+![List of commands](/Screenshots/Help.png)
+![Inventory](/Screenshots/Inventory.png)
+![Opening locks](/Screenshots/Open.png)
 
 ## Running the game
 Start the game through /src/main/scala/ui/AdventureGUI
